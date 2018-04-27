@@ -1,4 +1,4 @@
-### Viewing the existing commands:\
+### Viewing the existing commands:
 Note: import all doesn't work yet. Start all can be too much and will cause exchanges to time out purposefully.
 
 ![](https://github.com/CyborgDroid/gekko-python/blob/master/Screen%20Shot%202018-04-27%20at%2016.14.12.png)
