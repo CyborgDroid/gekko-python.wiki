@@ -21,6 +21,6 @@ Note: no need to add extension.
 
 ![](https://github.com/CyborgDroid/gekko-python/blob/master/Screen%20Shot%202018-04-27%20at%2016.26.59.png)
 
-### If using localhost you must use the flag --server='localhost'. To use a VPS with login credentials add details to server_credentials_api.json file. 
+### To use a VPS with login credentials add details to server_credentials_api.json file and add --server='VPS' to every command. 
 
-You can control your gekko VPS in the cloud with a python script running on your computer.
+You can control your gekko VPS in the cloud with a python script running on your computer!
